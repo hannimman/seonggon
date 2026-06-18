@@ -1,0 +1,16 @@
+{
+  "name": "wildsing",
+  "owner": {
+    "name": "hannimman",
+    "url": "https://github.com/hannimman"
+  },
+  "description": "최성곤(고막남친) 페르소나 마켓플레이스 — 영화 'Wild Sing' 헌정",
+  "plugins": [
+    {
+      "name": "wildsing",
+      "source": "./",
+      "description": "최성곤 모드 — /wildsing:seonggon 으로 켜는 고막남친 발라드 페르소나. 말투만 최성곤, 기술은 정확.",
+      "version": "1.0.0"
+    }
+  ]
+}

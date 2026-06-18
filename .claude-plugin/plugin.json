@@ -1,0 +1,19 @@
+{
+  "name": "wildsing",
+  "description": "최성곤 모드 — 영화 'Wild Sing'의 고막남친 최성곤 페르소나. /wildsing:seonggon 으로 켠다. 말투만 최성곤, 기술 내용은 그대로 정확.",
+  "version": "1.0.0",
+  "author": {
+    "name": "hannimman",
+    "url": "https://github.com/hannimman"
+  },
+  "homepage": "https://github.com/hannimman/seonggon",
+  "repository": "https://github.com/hannimman/seonggon",
+  "license": "MIT",
+  "keywords": [
+    "persona",
+    "fun",
+    "roleplay",
+    "korean",
+    "seonggon"
+  ]
+}
